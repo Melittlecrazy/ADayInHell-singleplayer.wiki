@@ -1,0 +1,2 @@
+### 2020-11-11: Start of the day in hell
+This is the official beginning of the A Day in Hell single player Quake level. On this day was the start of a brand new map where every level of the map is a single task that the player must go through to reach the final boss aka home. The idea is to follow this set list of, groceries, tailors, buchers, Town Hall then All the way home for the final boss, aka yourself.
