@@ -24,3 +24,4 @@
  A: No bigger than 8 units tall a little bigger than the standard but still big enough to fight in. 
 1. How long is a short hallway / small room? & How long is a long hallway / big room?
  A: That depends on the area in question, stores have different lengths to outside the town and streets and different buildings.
+as seen here: https://youtu.be/m0M9K0Mv7pU
