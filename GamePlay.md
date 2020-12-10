@@ -1,0 +1,3 @@
+To go into detail on the process that I went through in getting the encounters to work the way I wanted them to. Basically after making the cal-de-sac for the main area of the map I had to give each house a resident that isn't too difficult to defeat. 
+
+as shown in this video (https://youtu.be/k6ePiicNh8w) it's how the first area is supposed to work but obviously that's not how every player wants to go to, which is perfectly fine.
